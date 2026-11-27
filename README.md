@@ -14,5 +14,5 @@
 - Navegador atualizado.
 
 ## Observações
-- O projeto é um painel local de demonstração e não inclui autenticação de administrador. Antes de publicar na internet, implemente login, autorização, HTTPS, política de backup e revisão de segurança.
-- A busca dinâmica exibe até 50 resultados; a listagem normal usa paginação de 8 registros.
+- O projeto é um painel local de demonstração e não inclui autenticação de administrador.
+A busca dinâmica exibe até 50 resultados; a listagem normal usa paginação de 8 registros.
